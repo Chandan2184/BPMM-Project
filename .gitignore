@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Large event logs (download separately — see README)
+*.xes
+*.xes.gz
+
+# Generated outputs (regenerate with scripts)
+output/
+
+# Generated metrics at repo root
+analysis_results.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local assignment extract (optional)
+assignment_pdf_text.txt
