@@ -6,7 +6,7 @@ Designed for the **KLU BPMM course assignment** (2026): analyze both XES logs, c
 
 ---
 
-## Clone & replicate (GitHub)
+## Clone & replicate
 
 Follow these steps after cloning the repository to reproduce all results on a new machine.
 
